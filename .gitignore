@@ -1,0 +1,11 @@
+*.h5ad
+*.pt
+*.csv
+*.pdf
+__pycache__/
+.ipynb_checkpoints/
+Spateo Results/
+proximity_ratios/
+models/
+adatas/
+EOF
